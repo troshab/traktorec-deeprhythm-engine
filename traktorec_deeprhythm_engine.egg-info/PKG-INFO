@@ -1,0 +1,22 @@
+Metadata-Version: 2.4
+Name: traktorec-deeprhythm-engine
+Version: 1.0.0
+Summary: DeepRhythm BPM engine plugin for TraktoreC
+Author: troshab
+License: AGPL-3.0-only
+Project-URL: Homepage, https://github.com/troshab/traktorec-deeprhythm-engine
+Project-URL: Repository, https://github.com/troshab/traktorec-deeprhythm-engine
+Keywords: traktorec,bpm,deeprhythm,tempo
+Classifier: Development Status :: 4 - Beta
+Classifier: Topic :: Multimedia :: Sound/Audio :: Analysis
+Classifier: License :: OSI Approved :: GNU Affero General Public License v3
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Requires-Python: >=3.10
+License-File: LICENSE
+Requires-Dist: traktorec>=1.0.0
+Requires-Dist: deeprhythm>=0.0.13
+Requires-Dist: torch>=2.0
+Requires-Dist: numpy>=1.24
+Dynamic: license-file

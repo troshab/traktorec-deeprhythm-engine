@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+traktorec_deeprhythm/__init__.py
+traktorec_deeprhythm/engine.py
+traktorec_deeprhythm_engine.egg-info/PKG-INFO
+traktorec_deeprhythm_engine.egg-info/SOURCES.txt
+traktorec_deeprhythm_engine.egg-info/dependency_links.txt
+traktorec_deeprhythm_engine.egg-info/entry_points.txt
+traktorec_deeprhythm_engine.egg-info/requires.txt
+traktorec_deeprhythm_engine.egg-info/top_level.txt

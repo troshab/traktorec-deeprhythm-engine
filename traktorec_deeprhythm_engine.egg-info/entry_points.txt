@@ -1,0 +1,2 @@
+[traktorec.engines]
+deeprhythm = traktorec_deeprhythm:DeepRhythmEngine

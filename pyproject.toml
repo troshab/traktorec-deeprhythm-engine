@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "traktorec-deeprhythm-engine"
+version = "1.0.0"
+description = "DeepRhythm BPM engine plugin for TraktoreC"
+requires-python = ">=3.10"
+license = {text = "AGPL-3.0-only"}
+authors = [{name = "troshab"}]
+keywords = ["traktorec", "bpm", "deeprhythm", "tempo"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Topic :: Multimedia :: Sound/Audio :: Analysis",
+    "License :: OSI Approved :: GNU Affero General Public License v3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "traktorec>=1.0.0",
+    "deeprhythm>=0.0.13",
+    "torch>=2.0",
+    "numpy>=1.24",
+]
+
+[project.entry-points."traktorec.engines"]
+deeprhythm = "traktorec_deeprhythm:DeepRhythmEngine"
+
+[project.urls]
+Homepage = "https://github.com/troshab/traktorec-deeprhythm-engine"
+Repository = "https://github.com/troshab/traktorec-deeprhythm-engine"
+
+[tool.setuptools.packages.find]
+include = ["traktorec_deeprhythm*"]
